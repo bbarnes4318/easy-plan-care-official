@@ -8,8 +8,9 @@ This repository is a public, noindex, non-collecting website for material review
 - Official Medicare resources accessible without contact. Actual linked pages replace placeholder dialogs; their content accurately describes the current non-collecting build, not an approved live privacy policy.
 
 ## Required before final submission/release
+SMID is mandatory. Do not activate live lead processing or paid campaigns until a genuine ID, carrier authorization, and applicable HPMS disposition are recorded. See [carrier submission packet](smid-carrier-submission.md).
 1. Confirm legal operator/DBA, agency legal names, written downstream relationships, service areas and actual contact/privacy request channels. Agency names are inherited from supplied material, not independently verified.
-2. Standalone page classified as non-marketing communications (C); see [material classification](cy2027-material-classification.md). Obtain sponsoring carrier acknowledgment, applicable SMID and any required filing/disposition; reassess entire campaign.
+2. Standalone page classified as non-marketing communications (C); see [material classification](cy2027-material-classification.md). Obtain sponsoring carrier approval, unique authorized SMID (mandatory business release condition), and any required HPMS filing/disposition; reassess entire campaign.
 3. Standardized plan-count disclaimer does not directly apply to the documented independent lead-only entity. Confirm no selling-TPMO attribution or carrier contractual requirement changes that conclusion. See classification assessment.
 4. Verify each recipient's approved consent, actual data practices, contact information, retention and state privacy rights. Replace current non-collecting legal pages with verified final versions and review final exact rendering.
 5. Verify backend integration, recipient-specific signed consent evidence, secure delivery, revocation, DNC, TCPA/state rules, and downstream recording and oversight. No live backend exists in this repo.

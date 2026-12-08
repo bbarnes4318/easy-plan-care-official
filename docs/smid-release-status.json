@@ -1,0 +1,14 @@
+{
+  "contractYear": 2027,
+  "smidRequired": true,
+  "smid": null,
+  "proposedClassification": "C",
+  "classificationConfirmedByCarrier": false,
+  "carrierAuthorization": null,
+  "hpmsDisposition": null,
+  "hpmsFilingRequired": null,
+  "approvedMaterialCommit": null,
+  "reviewedWebsiteCommit": "652e2810ff299929e05fcb60ef12b56c8663344f",
+  "liveLeadCollectionAuthorized": false,
+  "releaseStatus": "BLOCKED_PENDING_AUTHORIZED_SMID_AND_APPROVAL"
+}
