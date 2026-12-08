@@ -9,8 +9,8 @@ This repository is a public, noindex, non-collecting website for material review
 
 ## Required before final submission/release
 1. Confirm legal operator/DBA, agency legal names, written downstream relationships, service areas and actual contact/privacy request channels. Agency names are inherited from supplied material, not independently verified.
-2. Obtain carrier compliance determination of communications vs marketing under 42 CFR 422.2260/423.2260 for entire campaign. If submission is required, carrier/sponsor or authorized submitter determines HPMS category, disposition and genuine SMID. Never invent one.
-3. Determine applicability of standardized TPMO disclaimer under 422.2267(e)(41)/423.2267(e)(41) for lead-only entity and downstream representation. If applicable, add exact CY2027 language with verified organization/plan counts and prominent placement. No SHIP reference is required by the updated standardized disclaimer. Do not invent counts or assert the lead generator sells plans.
+2. Standalone page classified as non-marketing communications (C); see [material classification](cy2027-material-classification.md). Obtain sponsoring carrier acknowledgment, applicable SMID and any required filing/disposition; reassess entire campaign.
+3. Standardized plan-count disclaimer does not directly apply to the documented independent lead-only entity. Confirm no selling-TPMO attribution or carrier contractual requirement changes that conclusion. See classification assessment.
 4. Verify each recipient's approved consent, actual data practices, contact information, retention and state privacy rights. Replace current non-collecting legal pages with verified final versions and review final exact rendering.
 5. Verify backend integration, recipient-specific signed consent evidence, secure delivery, revocation, DNC, TCPA/state rules, and downstream recording and oversight. No live backend exists in this repo.
 6. Obtain written carrier/compliance approval and applicable HPMS disposition before live campaign. Capture exact final pages and retest accessibility and form behavior.
