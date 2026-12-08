@@ -10,5 +10,17 @@
   "approvedMaterialCommit": null,
   "reviewedWebsiteCommit": "652e2810ff299929e05fcb60ef12b56c8663344f",
   "liveLeadCollectionAuthorized": false,
-  "releaseStatus": "BLOCKED_PENDING_AUTHORIZED_SMID_AND_APPROVAL"
+  "releaseStatus": "BLOCKED_PENDING_AUTHORIZED_SMID_AND_APPROVAL",
+  "proposedMaterialComponent": "EPM2027WEB001",
+  "documentedHistoricalMarketingWebsiteCode": "4037",
+  "currentHpmsCodeVerified": false,
+  "operatingPolicy": "docs/operating-policy.md",
+  "legalOperator": null,
+  "proposedPrivacyMailbox": "privacy@easyplanmatch.com",
+  "privacyMailboxVerified": false,
+  "recipientContractsVerified": false,
+  "retentionPolicyDefined": true,
+  "retentionEnforced": false,
+  "privacyRightsProcedureDefined": true,
+  "privacyRightsOperational": false
 }

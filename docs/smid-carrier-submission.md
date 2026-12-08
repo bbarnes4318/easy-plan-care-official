@@ -38,3 +38,12 @@ A plan or properly authorized TPMO can submit applicable materials under 422.226
 - https://www.cms.gov/about-cms/information-systems/hpms/help-desk-information
 - https://www.cms.gov/newsroom/fact-sheets/contract-year-2027-medicare-advantage-part-d-final-rule
 - Carrier example: https://files.urlinsgroup.com/acton/media/1878/humana--tpmo-marketing-reminders
+
+## Website code and prefilled submission instructions (research updated December 8, 2026)
+CMS's August 6, 2019 MCMG update, section 90.4, documents material code **4037** for third-party marketing websites; 4006 is for required plan websites. This is the documented historical marketing route, not a verified CY2027 menu entry or permission to classify the present communications page as marketing. Under current 422.2261(c), ordinary communications do not generally require HPMS filing. Do not use 4037 solely to obtain an ID for non-marketing material. If carrier/buyer requires an HPMS-filed M material, use 4037 if still available and applicable in the authorized account; otherwise select the current equivalent per the Marketing Module instructions. No automatic File & Use treatment is presumed for CY2027; authorized submitter verifies the actual disposition and applicable waiting period.
+
+Proposed unique alphanumeric identifier component: EPM2027WEB001 (reserved internally only; not an assigned SMID). Authorized carrier supplies the real contract/MCE prefix and confirms the suffix and uniqueness. A MULTI-PLAN prefix is limited to qualifying multi-plan marketing submissions with prior review by each affected MA organization; do not use it for the current C material.
+
+Carrier action: open the linked website and legal pages, route to PTC/third-party material review, assign the actual SMID, and return written clearance and any applicable HPMS disposition. The only inputs that the carrier controls are the contract IDs, authorized filing account, classification/route and actual approval. No website development requested. Do not upload an internal checklist as consumer marketing material.
+
+Reference: https://www.cms.gov/medicare/health-plans/managedcaremarketing/downloads/medicare_communications_and_marketing_guidelines_update_memo_-_8-6-19.pdf (section 90.4); current law https://www.law.cornell.edu/cfr/text/42/422.2261 and https://www.law.cornell.edu/cfr/text/42/422.2262.
