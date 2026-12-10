@@ -196,6 +196,56 @@ body[data-stage="3"] .funnel-foot{margin-top:10px}
 @media(min-width:1001px) and (max-height:760px){body[data-stage="3"] .nav{height:56px}body[data-stage="3"] .funnel{padding-top:6px}#authorization-panel{padding:14px 20px}#authorization-panel .auth-head{margin-bottom:10px;padding-bottom:9px}#authorization-panel .permission-finish{margin-top:9px;padding-top:9px}}
 @media(max-width:1000px){body[data-stage="3"] .funnel-wrap.wide{width:min(760px,calc(100% - 36px))}#authorization-panel .auth-head,#authorization-panel .permission-layout{grid-template-columns:1fr;gap:12px}#authorization-panel .permission-sidebar{padding:0 0 14px}#authorization-panel .permission-finish{grid-template-columns:1fr;gap:12px}#authorization-panel .auth-bottom .actions{align-items:stretch}#authorization-panel .auth-bottom .primary{width:100%}}
 @media(max-width:600px){body[data-stage="3"] .funnel-wrap.wide{width:calc(100% - 28px)}#authorization-panel{padding:16px}#authorization-panel .agency-picker .options{grid-template-columns:1fr}#authorization-panel .consent-tag{display:inline-block;margin-left:4px}}
+
+/* Permission v5: wide-first layout sized for a 640px usable desktop viewport. */
+@media(min-width:1001px){
+body[data-stage="3"] .nav{height:56px}
+body[data-stage="3"] .funnel{padding:6px 0 10px}
+body[data-stage="3"] .funnel-toolbar{margin-bottom:6px}
+body[data-stage="3"] .back{min-height:36px;padding:5px 12px}
+body[data-stage="3"] .funnel-wrap.wide{width:min(1320px,calc(100% - 48px))}
+#authorization-panel{padding:12px 20px 14px}
+#authorization-panel .auth-head{grid-template-columns:1.05fr .95fr;gap:20px;margin:0 0 9px;padding:0 0 8px;align-items:center}
+#authorization-panel .auth-head h1{font-size:32px;line-height:1.15}
+#authorization-panel .review-disclosure{font-size:15px;line-height:1.35}
+#authorization-panel .permission-layout{display:block}
+#authorization-panel .permission-sidebar{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px, .29fr);gap:8px 18px;border:0;padding:0;margin:0 0 10px;align-items:start}
+#authorization-panel .agency-picker{min-width:0;position:relative}
+#authorization-panel .agency-picker legend{font-size:17px;line-height:1.25;margin:0 0 4px}
+#authorization-panel .agency-picker #agency-hint{font-size:15px;line-height:1.3;margin:0 0 5px}
+#authorization-panel .agency-picker .options{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+#authorization-panel .agency-picker .option{min-height:44px;padding:5px 7px;gap:7px;font-size:15px;line-height:1.2}
+#authorization-panel .agency-picker .selection-count{font-size:14px;line-height:1.2;margin:4px 0 0}
+#authorization-panel .consent-scope{grid-column:2;grid-row:1;align-self:center;margin:0;padding:9px 11px;gap:3px;font-size:15px;line-height:1.3}
+#authorization-panel .consent-scope h2{font-size:16px;margin-bottom:2px}
+#authorization-panel #agency-error{grid-column:1/-1;margin:0!important}
+#authorization-panel .authorization{border-top:1px solid #e7e0eb;padding-top:8px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:baseline}
+#authorization-panel .authorization h2{font-size:17px;line-height:1.25;margin:0 0 6px}
+#authorization-panel .signature-note{font-size:15px;line-height:1.3;margin:0 0 6px}
+#authorization-panel .consent-grid{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch}
+#authorization-panel .consent,#authorization-panel .consent+.consent{padding:8px 10px;gap:9px;font-size:16px;line-height:1.3}
+#authorization-panel .consent strong{font-size:16px;line-height:1.25;margin-bottom:4px}
+#authorization-panel .consent-tag{font-size:14px;line-height:1.25}
+#authorization-panel .permission-finish{grid-template-columns:minmax(0,1fr) auto;gap:14px;margin-top:9px;padding-top:9px;align-items:center}
+#authorization-panel .consent-common{font-size:15px;line-height:1.33}
+#authorization-panel .auth-bottom .primary{min-height:48px;min-width:218px}
+#authorization-panel .auth-bottom .actions{gap:3px}
+body[data-stage="3"] .funnel-foot{margin-top:8px}
+}
+@media(min-width:1001px) and (max-width:1180px){
+#authorization-panel .permission-sidebar{grid-template-columns:minmax(0,1fr) minmax(190px,.28fr);gap:6px 12px}
+#authorization-panel .agency-picker .option{font-size:14px}
+#authorization-panel .auth-head h1{font-size:28px}
+}
+@media(min-width:1001px) and (max-height:680px){
+body[data-stage="3"] .nav{height:52px}
+body[data-stage="3"] .funnel-toolbar{margin-bottom:4px}
+#authorization-panel{padding:10px 18px 12px}
+#authorization-panel .auth-head{margin-bottom:7px;padding-bottom:6px}
+#authorization-panel .permission-sidebar{margin-bottom:7px}
+#authorization-panel .authorization{padding-top:6px}
+#authorization-panel .permission-finish{margin-top:7px;padding-top:7px}
+}
 </style></head><body><a class="skip" href="#main">Skip to content</a><header class="header"><div class="wrap nav"><a href="#home" id="brand" aria-label="EasyPlanMatch home"><img class="logo" src="assets/logo.png" alt="EasyPlanMatch"></a><nav class="navlinks" aria-label="Main navigation"><a href="#how">How it works</a><a href="#questions">Questions</a><a href="https://www.medicare.gov/" target="_blank" rel="noopener">Medicare.gov ↗</a></nav></div></header><main id="main">
 <div id="homepage"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow">Independent Medicare information</p><h1 id="hero-title" tabindex="-1">Your Medicare.<br><em>Your next chapter.</em></h1><p class="lead">Get answers to your Medicare questions. Connect with a licensed insurance agent to learn about coverage options in your area.</p><form id="zip-form" class="zip-form" method="post"><label for="start-zip">Start with your ZIP code</label><div class="zip-row"><input id="start-zip" name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="ZIP code" required><button class="primary" type="submit">Explore my options <span aria-hidden="true">→</span></button></div></form><p class="note"><span class="check" aria-hidden="true">✓</span> No obligation to enroll. You choose who may contact you.</p></div><div class="hero-image"><img src="assets/portrait.webp" alt="An older woman relaxing on a garden terrace" width="1200" height="900" fetchpriority="high"></div></section><div class="identity"><div class="wrap"><p><strong>EasyPlanMatch is an independent marketing and lead-generation service.</strong> Not an insurance agency. We do not sell or recommend insurance plans. Not affiliated with or endorsed by Medicare or any government agency.</p></div></div><section id="how" class="how"><div class="wrap"><div class="how-heading"><div><p class="eyebrow">Simple, on your terms</p><h2>One request. Your decision.</h2></div><p>Talk with a licensed agent about your coverage questions, without an obligation to change your plan.</p></div><div class="steps"><article class="step"><span class="step-number">01</span><h3>Start with your ZIP code</h3><p>Tell us your location and the type of coverage you're interested in.</p></article><article class="step"><span class="step-number">02</span><h3>Choose who may contact you</h3><p>Provide your contact information and authorize each insurance agency separately.</p></article><article class="step"><span class="step-number">03</span><h3>Explore your options</h3><p>Discuss coverage with a licensed insurance agent and make your own decision.</p></article></div></div></section><section class="info" id="information"><div class="wrap coverage-feature"><div><p class="eyebrow">Understanding your coverage</p><h2>What is Medicare Advantage?</h2></div><div class="coverage-copy"><p>Medicare Advantage (Part C) is an alternative way to receive Medicare Part A and Part B coverage through private insurance companies that contract with Medicare. Availability, costs and coverage vary by plan and location. Enrollment depends on eligibility and applicable enrollment periods.</p><a href="https://www.medicare.gov/" target="_blank" rel="noopener">Learn more at Medicare.gov ↗</a></div></div></section><section class="faq" id="questions"><div class="wrap faq-grid"><div class="faq-heading"><p class="eyebrow">Common questions</p><h2>Your questions, answered.</h2><p class="faq-intro">Helpful answers about how EasyPlanMatch works.</p></div><div id="faq"></div></div></section></div>
 <section id="funnel" class="funnel" hidden><div id="funnel-wrap" class="funnel-wrap"><div class="funnel-toolbar"><button type="button" class="back" id="back">← Back</button><div class="progress" aria-label="Request progress"><span data-number="1">ZIP code</span><span data-number="2">Your details</span><span data-number="3">Permission</span></div></div><form id="lead-form" method="post" autocomplete="off"><section class="panel" id="contact-panel"><p class="eyebrow">Step 2 of 3 · Your details</p><h1 tabindex="-1">Tell us about yourself.</h1><p class="panel-intro">If you submit a contact request, your information will be provided only to the insurance agencies you authorize for future contact by their licensed agents about your Medicare coverage interests. EasyPlanMatch may receive compensation for referrals. <a href="/privacy.html">Privacy Policy</a>.</p><div class="contact-layout"><div class="fields"><label class="field">First name<input name="first" autocomplete="given-name" required></label><label class="field">Last name<input name="last" autocomplete="family-name" required></label><label class="field">ZIP code<input name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" required></label><label class="field">Phone number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="(?:\+?1[ .\-]?)?(?:\([0-9]{3}\)|[0-9]{3})[ .\-]?[0-9]{3}[ .\-]?[0-9]{4}" title="Enter a 10-digit US telephone number" required></label><label class="field full">Email address (optional)<input name="email" type="email" autocomplete="email"></label></div><fieldset><legend>Which 2027 Medicare products interest you?</legend><p class="required-note" id="product-hint">Choose at least one.</p><div class="options" id="plans" aria-describedby="product-hint"></div></fieldset></div><div class="actions"><button class="primary" id="continue" type="button">Continue <span aria-hidden="true">→</span></button></div></section><section class="panel" id="authorization-panel" hidden>
