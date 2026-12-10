@@ -23,5 +23,10 @@
   "retentionEnforced": false,
   "privacyRightsProcedureDefined": true,
   "privacyRightsOperational": false,
-  "materialRevision": "d67a5ec — revised ivory ZIP-first funnel; all three steps and linked materials require review"
+  "materialRevision": "Ivory ZIP-first funnel; aligned FAQ and CY2027 consent v2; requires fresh exact-material review",
+  "consentVersion": "EPM-CY2027-20261210-v2",
+  "permissionMaxDays": 90,
+  "dispatchMaxDays": 30,
+  "consentEvidenceOperational": false,
+  "dncAndRNDOperational": false
 }
