@@ -22,5 +22,6 @@
   "retentionPolicyDefined": true,
   "retentionEnforced": false,
   "privacyRightsProcedureDefined": true,
-  "privacyRightsOperational": false
+  "privacyRightsOperational": false,
+  "materialRevision": "ZIP-first three-step website; entire funnel and linked legal pages require review"
 }
