@@ -8,7 +8,7 @@
   "hpmsDisposition": null,
   "hpmsFilingRequired": null,
   "approvedMaterialCommit": null,
-  "reviewedWebsiteCommit": "652e2810ff299929e05fcb60ef12b56c8663344f",
+  "reviewedWebsiteCommit": null,
   "liveLeadCollectionAuthorized": false,
   "releaseStatus": "BLOCKED_PENDING_AUTHORIZED_SMID_AND_APPROVAL",
   "proposedMaterialComponent": "EPM2027WEB001",
@@ -23,5 +23,5 @@
   "retentionEnforced": false,
   "privacyRightsProcedureDefined": true,
   "privacyRightsOperational": false,
-  "materialRevision": "ZIP-first three-step website; entire funnel and linked legal pages require review"
+  "materialRevision": "d67a5ec — revised ivory ZIP-first funnel; all three steps and linked materials require review"
 }
