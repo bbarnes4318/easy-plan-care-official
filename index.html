@@ -409,10 +409,64 @@ body[data-stage="1"] footer{padding:40px 0 48px}
 @media(max-width:1100px){:root{--page-gutter:32px;--section-space:48px;--column-space:24px;--feature-inset:32px}.request-wrap{width:min(760px,calc(100% - 2 * var(--page-gutter)))}.request-heading{grid-template-columns:1fr;gap:8px}.request-columns{grid-template-columns:1fr;gap:24px}.request-permissions{border-left:0;border-top:1px solid #e7e0eb;padding:24px 0 0}.request-finish{grid-template-columns:1fr;gap:16px}.one-page-form .actions{flex-direction:row;align-items:center;justify-content:flex-start}.one-page-form .actions .primary{min-width:220px}}
 @media(max-width:700px){:root{--page-gutter:20px;--section-space:40px;--group-space:24px;--column-space:24px;--feature-inset:24px}#homepage .hero{min-height:0}#homepage .hero-copy{padding-left:var(--page-gutter)}#homepage .steps{gap:24px}#homepage .how-heading{margin-bottom:24px}#homepage .faq .faq-grid{gap:24px}.request-hero{padding:32px 0}.one-page-form{padding:16px}.request-heading{margin-bottom:16px}.request-heading #request-title{font-size:34px}.one-page-form .fields{grid-template-columns:1fr 1fr;gap:12px}.one-page-form .field,.one-page-form .field-zip,.one-page-form .field-phone{grid-column:auto}.one-page-form .field-email{grid-column:1/-1}.one-page-form .field input{min-height:48px}.one-page-form #plans{grid-template-columns:1fr}.one-page-form .option,.one-page-form .agency-picker .option{font-size:16px}.one-page-form .actions{flex-direction:column;align-items:stretch;gap:12px}.one-page-form .actions .primary{width:100%;min-width:0}body[data-stage="1"] footer{padding:32px 0}}
 @media(max-width:400px){.one-page-form #agencies{grid-template-columns:1fr}.one-page-form .fields{grid-template-columns:1fr}.one-page-form .field-email{grid-column:auto}}
+
+/* The marketing homepage is independent of the request. Reveal a single compact form on intent. */
+#request[hidden]{display:none!important}
+#request{background:#faf8f5;padding:24px 0 32px;scroll-margin-top:0}
+#request .request-wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+#request .request-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin:0 0 16px}
+#request .request-heading #request-title{font-size:32px;line-height:1.15;margin:0 0 6px}
+#request .request-heading p{font-size:15px;line-height:1.4;margin:0;color:#51495a;max-width:76ch}
+#request .request-close{background:none;border:1px solid #ded6e5;border-radius:8px;color:#59318e;font-size:15px;font-weight:600;padding:8px 12px;min-height:44px;flex:none;white-space:nowrap}
+#request .one-page-form{padding:20px;border-radius:12px}
+#request .request-columns{gap:24px;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)}
+#request .request-permissions{padding-left:24px}
+#request .one-page-form .fields{gap:8px 12px}
+#request .one-page-form .field{gap:4px;font-size:15px}
+#request .one-page-form .field input{min-height:44px;padding:8px 10px}
+#request .request-choices{margin-top:16px;padding-top:12px}
+#request .one-page-form fieldset{margin:0 0 12px}
+#request .one-page-form fieldset:last-of-type{margin:0}
+#request .one-page-form .options{gap:2px 8px}
+#request .one-page-form #plans{grid-template-columns:repeat(2,minmax(0,1fr))}
+#request .one-page-form #agencies{grid-template-columns:repeat(2,minmax(0,1fr))}
+#request .one-page-form .option{min-height:40px;padding:4px 3px;font-size:15px;line-height:1.25;gap:8px}
+#request .request-scope,#request .signature-note{margin-bottom:8px}
+#request .one-page-form .consent-grid{gap:12px}
+#request .one-page-form .consent,#request .one-page-form .consent+.consent{font-size:15px;line-height:1.4;gap:10px}
+#request .one-page-form .consent+.consent{padding-top:12px}
+#request .request-finish{margin-top:16px;padding-top:12px;gap:20px}
+#request .one-page-form .actions .primary{min-height:48px;min-width:210px}
+@media(min-width:1101px) and (max-height:720px){
+#request{padding:12px 0 16px}
+#request .request-heading{margin-bottom:10px}
+#request .request-heading #request-title{font-size:28px}
+#request .one-page-form{padding:14px 18px}
+#request .request-columns{gap:20px}
+#request .request-permissions{padding-left:20px}
+#request .request-choices{margin-top:10px;padding-top:8px}
+#request .one-page-form fieldset{margin-bottom:8px}
+#request .request-finish{margin-top:10px;padding-top:10px}
+}
+@media(max-width:1000px){
+#request .request-wrap{width:min(760px,calc(100% - 36px))}
+#request .request-columns{grid-template-columns:1fr}
+#request .request-permissions{padding:20px 0 0}
+#request .request-heading{flex-wrap:wrap;gap:8px}
+}
+@media(max-width:650px){
+#request .request-wrap{width:calc(100% - 28px)}
+#request .one-page-form{padding:16px}
+#request .one-page-form .field input,#request .one-page-form .option{min-height:44px}
+#request .one-page-form #plans{grid-template-columns:1fr}
+#request .one-page-form .consent,#request .one-page-form .consent+.consent{font-size:16px;line-height:1.45}
+#request .request-close{min-height:44px}
+}
+@media(max-width:400px){#request .one-page-form #agencies{grid-template-columns:1fr}}
 </style></head><body data-stage="1"><a class="skip" href="#main">Skip to content</a><header class="header"><div class="wrap nav"><a href="#main" id="brand" aria-label="EasyPlanMatch home"><img class="logo" src="assets/logo.png" alt="EasyPlanMatch"></a><nav class="navlinks" aria-label="Main navigation"><a href="#how">How it works</a><a href="#questions">Questions</a><a href="https://www.medicare.gov/" target="_blank" rel="noopener">Medicare.gov ↗</a></nav></div></header><main id="main">
-<div id="homepage"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow">Independent Medicare information</p><h1 id="hero-title" tabindex="-1">Your Medicare.<br><em>Your next chapter.</em></h1><p class="lead">Connect with a licensed insurance agent to discuss Medicare coverage options in your area.</p><form id="zip-form" class="zip-form" method="post"><label for="start-zip">Start with your ZIP code</label><div class="zip-row"><input id="start-zip" name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="ZIP code" required><button class="primary" type="submit">Request a call <span aria-hidden="true">→</span></button></div></form><p class="note"><span class="check" aria-hidden="true">✓</span> No obligation to enroll. Only agencies you authorize will receive your information for a future call from a licensed agent.</p></div><div class="hero-image"><img src="assets/hero.webp" alt="An older couple enjoying time together" fetchpriority="high"></div></section><div class="identity"><div class="wrap"><p><strong>EasyPlanMatch is an independent marketing and lead-generation service.</strong> Not an insurance agency. We do not sell or recommend insurance plans. Not affiliated with or endorsed by Medicare or any government agency.</p><p style="margin-top:8px">The agencies you select may not offer every Medicare plan in your area. For information about all your options, visit <a href="https://www.medicare.gov/">Medicare.gov</a> or call <a href="tel:18006334227">1-800-MEDICARE (1-800-633-4227)</a>, 24 hours a day, 7 days a week (TTY: <a href="tel:18774862048">1-877-486-2048</a>).</p></div></div><section id="request" class="request-hero" aria-labelledby="request-title">
+<div id="homepage"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow">Independent Medicare information</p><h1 id="hero-title" tabindex="-1">Your Medicare.<br><em>Your next chapter.</em></h1><p class="lead">Connect with a licensed insurance agent to discuss Medicare coverage options in your area.</p><form id="zip-form" class="zip-form" method="post"><label for="start-zip">Start with your ZIP code</label><div class="zip-row"><input id="start-zip" name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="ZIP code" required><button class="primary" type="submit">Request a call <span aria-hidden="true">→</span></button></div></form><p class="note"><span class="check" aria-hidden="true">✓</span> No obligation to enroll. Only agencies you authorize will receive your information for a future call from a licensed agent.</p></div><div class="hero-image"><img src="assets/hero.webp" alt="An older couple enjoying time together" fetchpriority="high"></div></section><div class="identity"><div class="wrap"><p><strong>EasyPlanMatch is an independent marketing and lead-generation service.</strong> Not an insurance agency. We do not sell or recommend insurance plans. Not affiliated with or endorsed by Medicare or any government agency.</p><p style="margin-top:8px">The agencies you select may not offer every Medicare plan in your area. For information about all your options, visit <a href="https://www.medicare.gov/">Medicare.gov</a> or call <a href="tel:18006334227">1-800-MEDICARE (1-800-633-4227)</a>, 24 hours a day, 7 days a week (TTY: <a href="tel:18774862048">1-877-486-2048</a>).</p></div></div><section id="request" class="request-hero" aria-labelledby="request-title" hidden>
 <div class="request-wrap">
-<div class="request-heading"><div><h2 id="request-title" tabindex="-1">Request a call from a licensed agent.</h2></div><p>Choose your coverage interests and the agencies you authorize. EasyPlanMatch may receive referral compensation. No obligation to enroll.</p></div>
+<div class="request-heading"><div><h2 id="request-title" tabindex="-1">Request a call</h2><p>Choose your coverage interests and the agencies you authorize for future contact by a licensed insurance agent. EasyPlanMatch may receive referral compensation. No obligation to enroll.</p></div><button class="request-close" id="close-request" type="button">← Back to homepage</button></div>
 <form id="lead-form" class="one-page-form" method="post" novalidate>
 <div class="request-columns">
 <div class="request-left"><section class="request-details" aria-labelledby="details-title"><h2 id="details-title">Your information</h2><div class="fields"><label class="field">First name<input name="first" autocomplete="given-name" required></label><label class="field">Last name<input name="last" autocomplete="family-name" required></label><label class="field field-zip">ZIP code<input name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" required></label><label class="field field-phone">Phone number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="(?:\+?1[ .\-]?)?(?:\([0-9]{3}\)|[0-9]{3})[ .\-]?[0-9]{3}[ .\-]?[0-9]{4}" title="Enter a 10-digit US telephone number" required></label><label class="field field-email">Email address (optional)<input name="email" type="email" autocomplete="email"></label></div></section>
@@ -443,6 +497,13 @@ form.addEventListener('input',changed);form.addEventListener('change',changed);
 form.addEventListener('submit',e=>{e.preventDefault();validateGroups();$('agency-error').hidden=selected('agency').length>0;if(!form.reportValidity())return;$('agency-error').hidden=true;$('result').hidden=false;$('result').scrollIntoView({block:'nearest'});});
 window.addEventListener('pageshow',()=>{clearConsent();updateScope();validateGroups();});
 updateScope();validateGroups();
-$('zip-form').addEventListener('submit',e=>{e.preventDefault();const input=$('start-zip');if(!input.reportValidity())return;const value=input.value.trim();if(form.elements.zip.value!==value){form.elements.zip.value=value;clearConsent();$('result').hidden=true;updateScope();validateGroups();}const title=$('request-title');title.focus({preventScroll:true});$('request').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});});
+const request=$('request'),startZip=$('start-zip'),zipButton=$('zip-form').querySelector('button[type=submit]');
+zipButton.setAttribute('aria-controls','request');zipButton.setAttribute('aria-expanded','false');
+function showRequest(focus=true){request.hidden=false;zipButton.setAttribute('aria-expanded','true');if(focus){$('request-title').focus({preventScroll:true});request.scrollIntoView({behavior:'instant',block:'start'});}}
+function closeRequest(){clearConsent();$('result').hidden=true;$('agency-error').hidden=true;request.hidden=true;zipButton.setAttribute('aria-expanded','false');if(location.hash==='#request')history.replaceState(history.state,'',location.pathname+location.search);startZip.focus({preventScroll:true});$('hero-title').scrollIntoView({behavior:'instant',block:'center'});}
+$('zip-form').addEventListener('submit',e=>{e.preventDefault();if(!startZip.reportValidity())return;const value=startZip.value.trim();if(form.elements.zip.value!==value){form.elements.zip.value=value;clearConsent();$('result').hidden=true;updateScope();validateGroups();}showRequest();});
+$('close-request').addEventListener('click',closeRequest);
+if(location.hash==='#request')showRequest(false);
+window.addEventListener('hashchange',()=>{if(location.hash==='#request')showRequest();});
 const faq=[['What does EasyPlanMatch do?','EasyPlanMatch is an independent marketing service that connects consumers with licensed insurance agencies they authorize.'],['Is EasyPlanMatch an insurance agency?','No. EasyPlanMatch is not an insurance company or insurance agency.'],['Who will contact me?','Licensed agents of the insurance agencies you select and authorize.'],['Does submitting this form enroll me in Medicare?','No. EasyPlanMatch does not enroll consumers in Medicare plans.'],['Am I required to change coverage?','No. You can discuss coverage with an agent and make your own decision.'],['How will my information be shared?','Only agencies you specifically authorize may receive your request, as described in the consent language.'],['Can I access information without requesting contact?','Yes. You can use the information on this page or visit Medicare.gov without requesting contact.'],['Is EasyPlanMatch affiliated with the government?','No. It is not affiliated with or endorsed by Medicare or any government agency.'],['How can I withdraw permission to be contacted?','See Privacy Choices & consent withdrawal in the footer. You may also withdraw permission directly with any agency you previously authorized.']];faq.forEach(([q,a])=>{const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=q;p.textContent=a;d.append(s,p);$('faq').append(d)});
 </script></body></html>
