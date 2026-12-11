@@ -346,73 +346,84 @@ body[data-stage="3"] .funnel{padding-top:6px}
 #authorization-panel .permission-finish{margin-top:7px;padding-top:7px}
 }
 
-/* Single-page request — two balanced, accessible sections. */
-.request-hero{background:#f8f5fa;padding:24px 0 28px}
-.request-wrap{width:min(1256px,calc(100% - 64px));margin:auto}
-.request-heading{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:end;gap:28px;margin:0 0 18px}
-.request-kicker{font-size:12px;line-height:1.3;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6941a5;margin:0 0 6px}
-.request-heading h1{font:400 clamp(32px,3.4vw,46px)/1.08 Georgia,serif;letter-spacing:-.04em;color:#392546;margin:0}
-.request-heading>p{margin:0;font-size:15px;line-height:1.4;color:#51495a;max-width:65ch}
-.one-page-form{background:#fff;border:1px solid #e3dce8;border-radius:16px;padding:24px;box-shadow:0 8px 28px #36243e08}
-.request-columns{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:28px;align-items:start}
+/* Shared editorial layout and request form. 4/8px spacing rhythm, logical grouping. */
+:root{--page-gutter:clamp(24px,4vw,56px);--content-max:1200px;--section-space:64px;--group-space:32px;--column-space:40px;--feature-inset:40px}
+#homepage .hero-copy{padding-left:max(var(--page-gutter),calc((100vw - var(--content-max))/2))}
+#homepage .hero{min-height:530px}
+#homepage .identity{padding:16px 0;background:#fff}
+#homepage .identity p{max-width:100ch;line-height:1.5}
+#homepage .how{padding:var(--section-space) 0}
+#homepage .how-heading{margin-bottom:32px}
+#homepage .steps{gap:40px}
+#homepage .step{padding-top:20px}
+#homepage .faq{padding:var(--section-space) 0}
+#homepage .faq .faq-grid{width:min(var(--content-max),calc(100% - 2 * var(--page-gutter)));gap:40px}
+body[data-stage="1"] footer{padding:40px 0 48px}
+.request-hero{background:#f8f5fa;padding:48px 0;scroll-margin-top:0}
+.request-wrap{width:min(var(--content-max),calc(100% - 2 * var(--page-gutter)));margin:auto}
+.request-heading{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:32px;align-items:end;margin:0 0 24px}
+.request-heading #request-title{font:400 clamp(30px,3vw,42px)/1.13 Georgia,serif;letter-spacing:-.035em;color:#392546;margin:0}
+.request-heading>p{margin:0;font-size:16px;line-height:1.45;color:#51495a}
+.one-page-form{background:#fff;border:1px solid #e3dce8;border-radius:16px;padding:24px;box-shadow:0 4px 20px #36243e08}
+.request-columns{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:32px;align-items:start}
 .request-left,.request-permissions{min-width:0}
-.request-permissions{border-left:1px solid #e7e0eb;padding-left:28px}
-.one-page-form h2,.one-page-form legend{font:700 18px/1.25 Arial,Helvetica,sans-serif;color:#392546;margin:0 0 8px;letter-spacing:0}
-.one-page-form .fields{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px;margin:0}
-.one-page-form .field{font-size:15px;line-height:1.3;gap:4px}
-.one-page-form .field input{min-height:44px;font-size:16px;padding:8px 11px;border-color:#a99db3}
-.one-page-form .field.full{grid-column:1/-1}
-.request-choices{margin-top:16px;padding-top:14px;border-top:1px solid #e7e0eb}
-.one-page-form fieldset{margin:0 0 12px}
+.request-permissions{border-left:1px solid #e7e0eb;padding-left:32px}
+.one-page-form h2,.one-page-form legend{font:700 18px/1.3 Arial,Helvetica,sans-serif;color:#392546;margin:0 0 8px;letter-spacing:0}
+.one-page-form .fields{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px 12px;margin:0}
+.one-page-form .field{grid-column:span 5;font-size:15px;line-height:1.3;gap:4px;min-width:0}
+.one-page-form .field-zip{grid-column:span 2}
+.one-page-form .field-phone{grid-column:span 5}
+.one-page-form .field-email{grid-column:span 7}
+.one-page-form .field input{min-height:48px;font-size:16px;padding:10px 12px;border-color:#a99db3;border-radius:8px}
+.one-page-form .field-zip input{padding-inline:8px}
+.request-choices{margin-top:24px;padding-top:20px;border-top:1px solid #e7e0eb}
+.one-page-form fieldset{margin:0 0 20px;min-width:0}
 .one-page-form fieldset:last-of-type{margin:0}
 .one-page-form fieldset legend{margin-bottom:4px}
-.one-page-form #product-hint,.one-page-form #agency-hint{font-size:14px;line-height:1.3;margin:0 0 6px;color:#51495a}
-.one-page-form .options{display:grid;gap:6px}
-.one-page-form #plans{grid-template-columns:repeat(3,minmax(0,1fr))}
-.one-page-form #agencies{grid-template-columns:repeat(3,minmax(0,1fr))}
-.one-page-form .option,.one-page-form .agency-picker .option{display:flex;align-items:center;min-height:44px;gap:8px;border:1px solid #ded6e5;background:#fff;border-radius:7px;padding:6px 8px;font-size:14px;line-height:1.25;box-shadow:none}
-.one-page-form .option:hover{background:#f8f5fa;border-color:#a990c4}
-.one-page-form .option:has(input:checked){border-color:#6941a5;background:#f5effb}
+.one-page-form #product-hint,.one-page-form #agency-hint{font-size:15px;line-height:1.35;margin:0 0 8px;color:#51495a}
+.one-page-form .options{display:grid;gap:4px 12px}
+.one-page-form #plans,.one-page-form #agencies{grid-template-columns:repeat(2,minmax(0,1fr))}
+.one-page-form .option,.one-page-form .agency-picker .option{display:flex;align-items:center;min-height:44px;gap:10px;border:1px solid transparent;background:transparent;border-radius:7px;padding:6px 4px;font-size:15px;line-height:1.3;box-shadow:none}
+.one-page-form .option:hover{background:#f8f5fa}
+.one-page-form .option:has(input:checked){border-color:#e0d3ee;background:#f5effb}
 .one-page-form input[type=checkbox]{width:22px;height:22px;flex:0 0 22px;accent-color:#6941a5}
-.one-page-form .selection-count,.request-small{font-size:14px;line-height:1.35;color:#51495a;margin:6px 0 0}
-.request-scope{font-size:14px;line-height:1.3;color:#51495a;overflow-wrap:anywhere;margin:0 0 6px}
+.one-page-form .selection-count,.request-small{font-size:14px;line-height:1.4;color:#51495a;margin:8px 0 0}
+.request-scope{font-size:15px;line-height:1.4;color:#51495a;overflow-wrap:anywhere;margin:0 0 12px}
 .one-page-form .authorization{border:0;margin:0;padding:0}
-.one-page-form .signature-note{font-size:14px;line-height:1.35;color:#51495a;margin:0 0 9px}
-.one-page-form .consent-grid{grid-template-columns:1fr;gap:10px}
-.one-page-form .consent,.one-page-form .consent+.consent{border:0;background:transparent;padding:0;border-radius:0;gap:10px;font-size:15px;line-height:1.36;color:#3d3544}
-.one-page-form .consent+.consent{border-top:1px solid #e7e0eb;padding-top:10px}
-.one-page-form .consent strong{font-size:16px;line-height:1.25;margin-bottom:4px}
-.one-page-form .consent-tag{font-size:13px;font-weight:400;color:#51495a;margin-left:4px}
-.request-finish{display:block;border-top:1px solid #e7e0eb;margin-top:12px;padding-top:12px}
-.one-page-form .consent-common{margin:0!important;font-size:14px;line-height:1.4;color:#51495a}
+.one-page-form .signature-note{font-size:15px;line-height:1.4;color:#51495a;margin:0 0 12px}
+.one-page-form .consent-grid{grid-template-columns:1fr;gap:16px}
+.one-page-form .consent,.one-page-form .consent+.consent{border:0;background:transparent;padding:0;border-radius:0;gap:12px;font-size:16px;line-height:1.45;color:#3d3544}
+.one-page-form .consent+.consent{border-top:1px solid #e7e0eb;padding-top:16px}
+.one-page-form .consent strong{font-size:16px;line-height:1.3;margin-bottom:4px}
+.one-page-form .consent-tag{font-size:14px;font-weight:400;color:#51495a;margin-left:4px}
+.request-finish{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;border-top:1px solid #e7e0eb;margin-top:24px;padding-top:20px}
+.one-page-form .consent-common{margin:0!important;font-size:15px;line-height:1.4;color:#51495a}
 .one-page-form .consent-common p{margin:0}
-.one-page-form .actions{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;gap:14px;padding:0;margin:12px 0 0;border:0}
-.one-page-form .actions .primary{flex:1;min-height:48px;min-width:0;white-space:nowrap}
-.one-page-form .no-contact-link{font-size:14px;line-height:1.35;flex:none;max-width:12ch}
-.one-page-form .notice{margin:12px 0 0!important}
-
-@media(min-width:1001px) and (max-height:720px){
-.request-hero{padding:10px 0 14px}.request-wrap{width:min(1300px,calc(100% - 48px))}.request-heading{margin-bottom:10px;gap:24px}.request-heading h1{font-size:36px}.one-page-form{padding:16px 20px}.request-columns{gap:20px}.request-permissions{padding-left:20px}.one-page-form .fields{gap:7px 10px}.request-choices{margin-top:10px;padding-top:10px}.one-page-form fieldset{margin-bottom:8px}.one-page-form .option,.one-page-form .agency-picker .option{min-height:44px}.one-page-form .consent-grid{gap:8px}.one-page-form .consent+.consent{padding-top:8px}.request-finish{margin-top:9px;padding-top:9px}.one-page-form .actions{margin-top:9px}
+.one-page-form .actions{display:flex;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;gap:8px;padding:0;margin:0;border:0}
+.one-page-form .actions .primary{min-height:52px;min-width:232px;white-space:nowrap}
+.one-page-form .no-contact-link{font-size:15px;line-height:1.35}
+.one-page-form .notice{margin:16px 0 0!important}
+@media(min-width:1101px) and (max-height:760px){
+.request-hero{padding:20px 0 24px}.request-heading{margin-bottom:12px;gap:24px}.request-heading #request-title{font-size:32px}.request-heading>p{font-size:15px}.one-page-form{padding:16px 20px}.request-columns{gap:24px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.request-permissions{padding-left:24px}.one-page-form .fields{gap:8px 12px}.one-page-form .field input{min-height:44px;padding-block:8px}.request-choices{margin-top:12px;padding-top:12px}.one-page-form fieldset{margin-bottom:12px}.one-page-form #product-hint,.one-page-form #agency-hint{margin-bottom:4px}.one-page-form .option,.one-page-form .agency-picker .option{min-height:40px;padding-block:4px}.one-page-form .consent-grid{gap:10px}.one-page-form .consent,.one-page-form .consent+.consent{line-height:1.35}.one-page-form .consent+.consent{padding-top:10px}.request-scope,.one-page-form .signature-note{margin-bottom:8px}.request-finish{margin-top:12px;padding-top:12px;gap:20px}.one-page-form .consent-common{font-size:15px;line-height:1.35}.one-page-form .actions .primary{min-height:48px}.one-page-form .actions{gap:4px}
 }
-@media(max-width:1000px){.request-wrap{width:min(760px,calc(100% - 40px))}.request-heading{grid-template-columns:1fr;gap:8px}.request-columns{grid-template-columns:1fr;gap:20px}.request-permissions{border-left:0;border-top:1px solid #e7e0eb;padding:18px 0 0}.one-page-form .consent,.one-page-form .consent+.consent{font-size:16px}}
-@media(max-width:650px){.request-wrap{width:calc(100% - 28px)}.request-hero{padding:18px 0}.request-heading h1{font-size:34px}.one-page-form{padding:16px}.one-page-form #plans{grid-template-columns:1fr}.one-page-form #agencies{grid-template-columns:repeat(2,minmax(0,1fr))}.one-page-form .option,.one-page-form .agency-picker .option{font-size:16px}.one-page-form .consent-common{font-size:15px}.one-page-form .actions{flex-direction:column;align-items:stretch;text-align:center;gap:12px}.one-page-form .actions .primary{width:100%}.one-page-form .no-contact-link{max-width:none}}
-@media(max-width:360px){.one-page-form #agencies,.one-page-form .fields{grid-template-columns:1fr}}
-.request-heading #request-title{font:400 clamp(30px,3.2vw,44px)/1.08 Georgia,serif;letter-spacing:-.04em;color:#392546;margin:0;scroll-margin-top:16px}.request-hero{scroll-margin-top:12px}
+@media(max-width:1100px){:root{--page-gutter:32px;--section-space:48px;--column-space:24px;--feature-inset:32px}.request-wrap{width:min(760px,calc(100% - 2 * var(--page-gutter)))}.request-heading{grid-template-columns:1fr;gap:8px}.request-columns{grid-template-columns:1fr;gap:24px}.request-permissions{border-left:0;border-top:1px solid #e7e0eb;padding:24px 0 0}.request-finish{grid-template-columns:1fr;gap:16px}.one-page-form .actions{flex-direction:row;align-items:center;justify-content:flex-start}.one-page-form .actions .primary{min-width:220px}}
+@media(max-width:700px){:root{--page-gutter:20px;--section-space:40px;--group-space:24px;--column-space:24px;--feature-inset:24px}#homepage .hero{min-height:0}#homepage .hero-copy{padding-left:var(--page-gutter)}#homepage .steps{gap:24px}#homepage .how-heading{margin-bottom:24px}#homepage .faq .faq-grid{gap:24px}.request-hero{padding:32px 0}.one-page-form{padding:16px}.request-heading{margin-bottom:16px}.request-heading #request-title{font-size:34px}.one-page-form .fields{grid-template-columns:1fr 1fr;gap:12px}.one-page-form .field,.one-page-form .field-zip,.one-page-form .field-phone{grid-column:auto}.one-page-form .field-email{grid-column:1/-1}.one-page-form .field input{min-height:48px}.one-page-form #plans{grid-template-columns:1fr}.one-page-form .option,.one-page-form .agency-picker .option{font-size:16px}.one-page-form .actions{flex-direction:column;align-items:stretch;gap:12px}.one-page-form .actions .primary{width:100%;min-width:0}body[data-stage="1"] footer{padding:32px 0}}
+@media(max-width:400px){.one-page-form #agencies{grid-template-columns:1fr}.one-page-form .fields{grid-template-columns:1fr}.one-page-form .field-email{grid-column:auto}}
 </style></head><body data-stage="1"><a class="skip" href="#main">Skip to content</a><header class="header"><div class="wrap nav"><a href="#main" id="brand" aria-label="EasyPlanMatch home"><img class="logo" src="assets/logo.png" alt="EasyPlanMatch"></a><nav class="navlinks" aria-label="Main navigation"><a href="#how">How it works</a><a href="#questions">Questions</a><a href="https://www.medicare.gov/" target="_blank" rel="noopener">Medicare.gov ↗</a></nav></div></header><main id="main">
 <div id="homepage"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow">Independent Medicare information</p><h1 id="hero-title" tabindex="-1">Your Medicare.<br><em>Your next chapter.</em></h1><p class="lead">Connect with a licensed insurance agent to discuss Medicare coverage options in your area.</p><form id="zip-form" class="zip-form" method="post"><label for="start-zip">Start with your ZIP code</label><div class="zip-row"><input id="start-zip" name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="ZIP code" required><button class="primary" type="submit">Request a call <span aria-hidden="true">→</span></button></div></form><p class="note"><span class="check" aria-hidden="true">✓</span> No obligation to enroll. Only agencies you authorize will receive your information for a future call from a licensed agent.</p></div><div class="hero-image"><img src="assets/hero.webp" alt="An older couple enjoying time together" fetchpriority="high"></div></section><div class="identity"><div class="wrap"><p><strong>EasyPlanMatch is an independent marketing and lead-generation service.</strong> Not an insurance agency. We do not sell or recommend insurance plans. Not affiliated with or endorsed by Medicare or any government agency.</p><p style="margin-top:8px">The agencies you select may not offer every Medicare plan in your area. For information about all your options, visit <a href="https://www.medicare.gov/">Medicare.gov</a> or call <a href="tel:18006334227">1-800-MEDICARE (1-800-633-4227)</a>, 24 hours a day, 7 days a week (TTY: <a href="tel:18774862048">1-877-486-2048</a>).</p></div></div><section id="request" class="request-hero" aria-labelledby="request-title">
 <div class="request-wrap">
-<div class="request-heading"><div><p class="request-kicker">Independent Medicare information</p><h2 id="request-title" tabindex="-1">Request a call from a licensed agent.</h2></div><p>Request a future call from a licensed insurance agent. EasyPlanMatch is an independent lead-generation service and may receive referral compensation. No obligation to enroll.</p></div>
+<div class="request-heading"><div><h2 id="request-title" tabindex="-1">Request a call from a licensed agent.</h2></div><p>Choose your coverage interests and the agencies you authorize. EasyPlanMatch may receive referral compensation. No obligation to enroll.</p></div>
 <form id="lead-form" class="one-page-form" method="post" novalidate>
 <div class="request-columns">
-<div class="request-left"><section class="request-details" aria-labelledby="details-title"><h2 id="details-title">Your information</h2><div class="fields"><label class="field">First name<input name="first" autocomplete="given-name" required></label><label class="field">Last name<input name="last" autocomplete="family-name" required></label><label class="field">ZIP code<input name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" required></label><label class="field">Phone number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="(?:\+?1[ .\-]?)?(?:\([0-9]{3}\)|[0-9]{3})[ .\-]?[0-9]{3}[ .\-]?[0-9]{4}" title="Enter a 10-digit US telephone number" required></label><label class="field full">Email address (optional)<input name="email" type="email" autocomplete="email"></label></div></section>
+<div class="request-left"><section class="request-details" aria-labelledby="details-title"><h2 id="details-title">Your information</h2><div class="fields"><label class="field">First name<input name="first" autocomplete="given-name" required></label><label class="field">Last name<input name="last" autocomplete="family-name" required></label><label class="field field-zip">ZIP code<input name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" required></label><label class="field field-phone">Phone number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="(?:\+?1[ .\-]?)?(?:\([0-9]{3}\)|[0-9]{3})[ .\-]?[0-9]{3}[ .\-]?[0-9]{4}" title="Enter a 10-digit US telephone number" required></label><label class="field field-email">Email address (optional)<input name="email" type="email" autocomplete="email"></label></div></section>
 <section class="request-choices" aria-label="Coverage and agency selection"><fieldset><legend>2027 Medicare coverage interests</legend><p class="required-note" id="product-hint">Choose at least one.</p><div class="options" id="plans" aria-describedby="product-hint"></div></fieldset><fieldset class="agency-picker"><legend>Choose your insurance agencies</legend><p id="agency-hint">Select each agency you want to hear from.</p><div class="options" id="agencies" aria-describedby="agency-hint"></div><p class="selection-count" id="agency-count" role="status" aria-live="polite">No agencies selected</p></fieldset><p id="agency-error" class="error" role="alert" hidden>Please select at least one agency to request contact.</p><p class="request-small">Only agencies you authorize may receive your information. <a href="/privacy.html">Privacy Policy</a>.</p></section></div>
-<section class="request-permissions" aria-label="Contact permissions"><div class="request-scope" aria-live="polite"><span id="signed-phone">Your phone number</span><span id="signed-email-row" hidden> · <span id="signed-email"></span></span><span id="signed-products" hidden></span><span id="signed-agencies" hidden></span></div><div class="authorization" data-consent-version="EPM-CY2027-20261210-v7"><h2>Permission to contact you</h2>
+<section class="request-permissions" aria-label="Contact permissions"><div class="request-scope"><strong>Contact:</strong> <span id="signed-phone">Your phone number</span><span id="signed-email-row" hidden> · <span id="signed-email"></span></span><span id="signed-products" hidden></span><span id="signed-agencies" hidden></span></div><div class="authorization" data-consent-version="EPM-CY2027-20261210-v7"><h2>Permission to contact you</h2>
 <p class="signature-note">Checking a box below and submitting electronically signs that permission.</p>
 <div class="consent-grid">
 <label class="consent"><input type="checkbox" name="liveConsent" required><span><strong>Share my information and call <span class="consent-tag">Required for a call</span></strong>I give prior express written consent to EasyPlanMatch to share my information separately with each selected agency and to each selected agency and its licensed agents to make live calls to my displayed number for marketing or enrollment in my selected 2027 Medicare products, even on federal or state Do Not Call lists where lawful. I am authorized to consent for this number.</span></label>
 <label class="consent"><input type="checkbox" name="optionalConsent"><span><strong>Automated calls, texts and emails <span class="consent-tag">Optional</span></strong>I give each selected agency prior express written consent for marketing calls and texts to that number, including use of an automatic telephone dialing system or artificial, prerecorded or AI-generated voice, about my selected 2027 coverage, even on Do Not Call lists where lawful, and marketing emails to my provided address. Message frequency varies; message and data rates may apply. Reply STOP to texts.</span></label>
-</div></div>
-<div class="request-finish"><div class="consent-common"><p>Consent is voluntary and not a condition of purchasing any goods or services, receiving Medicare benefits or enrolling. This request is not a Scope of Appointment or enrollment application and does not change your coverage. Permission expires after 90 days or earlier upon revocation, contract-year end or as required by law. <a href="/choices.html">Withdraw consent</a> at any time or contact an authorized agency. By submitting, I acknowledge the <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms of Use</a>.</p></div><div class="actions"><button class="primary" type="submit">Submit my request <span aria-hidden="true">→</span></button><a class="no-contact-link" href="https://www.medicare.gov/">Continue without contact</a></div></div></section></div><p class="notice" role="alert" id="result" hidden>This is a review copy. No information was sent or saved by the form. Visit Medicare.gov or call 1-800-MEDICARE (1-800-633-4227), 24 hours a day, 7 days a week, for assistance.</p>
+</div></div></section></div>
+<div class="request-finish"><div class="consent-common"><p>Consent is voluntary and not a condition of purchasing any goods or services, receiving Medicare benefits or enrolling. This request is not a Scope of Appointment or enrollment application and does not change your coverage. Permission expires after 90 days or earlier upon revocation, contract-year end or as required by law. <a href="/choices.html">Withdraw consent</a> at any time or contact an authorized agency. By submitting, I acknowledge the <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms of Use</a>.</p></div><div class="actions"><button class="primary" type="submit">Submit my request <span aria-hidden="true">→</span></button><a class="no-contact-link" href="https://www.medicare.gov/">Continue without contact</a></div></div><p class="notice" role="alert" id="result" hidden>This is a review copy. No information was sent or saved by the form. Visit Medicare.gov or call 1-800-MEDICARE (1-800-633-4227), 24 hours a day, 7 days a week, for assistance.</p>
 </form>
 </div></section><section id="how" class="how"><div class="wrap"><div class="how-heading"><div><p class="eyebrow">Simple, on your terms</p><h2>One request. Your decision.</h2></div><p>Talk with a licensed agent about your coverage questions, without an obligation to change your plan.</p></div><div class="steps"><article class="step"><span class="step-number">01</span><h3>Enter your details</h3><p>Tell us your location and the type of coverage you're interested in.</p></article><article class="step"><span class="step-number">02</span><h3>Choose who may contact you</h3><p>Provide your contact information and authorize each insurance agency separately.</p></article><article class="step"><span class="step-number">03</span><h3>Explore your options</h3><p>Discuss coverage with a licensed insurance agent and make your own decision.</p></article></div></div></section><section class="info" id="information"><div class="wrap coverage-feature"><div><p class="eyebrow">Understanding your coverage</p><h2>What is Medicare Advantage?</h2></div><div class="coverage-copy"><p>Medicare Advantage (Part C) is an alternative way to receive Medicare Part A and Part B coverage through private insurance companies that contract with Medicare. Availability, costs and coverage vary by plan and location. Enrollment is limited to applicable election periods, including initial enrollment and special enrollment periods for those who qualify.</p><a href="https://www.medicare.gov/" target="_blank" rel="noopener">Learn more at Medicare.gov ↗</a></div></div></section><section class="faq" id="questions"><div class="wrap faq-grid"><div class="faq-heading"><p class="eyebrow">Common questions</p><h2>Your questions, answered.</h2><p class="faq-intro">Helpful answers about how EasyPlanMatch works.</p></div><div id="faq"></div></div></section></div>
 </main>
